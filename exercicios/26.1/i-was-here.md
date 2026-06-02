@@ -82,3 +82,8 @@
 
 - **Email**: <alcx@cesar.school>
 - **Repositório**: [Meu repositório da fase 1](https://github.com/Analu-dth/atividades-ic-git-2026-1)
+
+### Pedro Correia Antunes
+
+- **Email**: <pca2@cesar.school>
+- **Repositório**: [Meu repositório da fase 1](https://github.com/Pedro-Correia-Antunes/atividades-ic-git-2026-1)
