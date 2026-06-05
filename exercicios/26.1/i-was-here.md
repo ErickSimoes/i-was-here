@@ -69,6 +69,11 @@
 - **Email**: <fafs@cesar.school>
 - **Repositório**: [Meu repositório da fase 1](https://github.com/felipeassiss/atividades-ic-git-2026-1)
 
+### Caio Belmont
+
+- **Email**: <chsb@cesar.school>
+- **Repositório**: [Meu repositório da fase 1](https://github.com/BelmontBeta/atividades-ic-git-2026-1)
+
 ### Henrique Carneiro
 
 - **Email**: <jhcl@cesar.school>
